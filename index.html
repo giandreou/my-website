@@ -155,7 +155,53 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 </div></section>
 
 <style>
-.cont{padding-block:clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 56px;align-items:center}
+.two{padding-block:clamp(56px,8vw,112px)}
+.two+.two{padding-top:0}
+.two h2+p{margin:14px 0 0;max-width:58ch;color:var(--soft)}
+.get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:36px}
+.get h3{margin:0;padding-bottom:12px;border-bottom:2px solid var(--ink);font-size:clamp(21px,2.2vw,26px);font-weight:600;line-height:1.3}
+.get ul{list-style:none;margin:0;padding:0}
+.get li{padding:13px 0;border-bottom:1px solid var(--line)}
+.how{list-style:none;counter-reset:n;margin:36px 0 0;padding:0}
+.how li{counter-increment:n;display:grid;grid-template-columns:56px minmax(0,4fr) minmax(0,7fr);gap:4px 24px;align-items:baseline;padding:20px 0;border-top:1px solid var(--line)}
+.how li:last-child{border-bottom:1px solid var(--line)}
+.how li::before{content:counter(n);font-size:26px;font-weight:600;line-height:1.2;color:#96640c}
+.how h3{margin:0;font-size:clamp(20px,2vw,24px);font-weight:600;line-height:1.3}
+.how p{margin:0;max-width:60ch}
+@media(max-width:760px){.get{grid-template-columns:minmax(0,1fr)}.how li{grid-template-columns:36px minmax(0,1fr);gap:4px 12px}.how p{grid-column:2}}
+</style>
+<section class="w two" id="paradotea">
+<h2>Τι παραλαμβάνετε</h2>
+<div class="get">
+<div><h3>Σχέδια</h3><ul>
+<li>Φωτισμός, κυκλώματα και διακόπτες</li>
+<li>Πρίζες και παροχές συσκευών</li>
+<li>Δίκτυο δεδομένων και τηλέφωνο</li>
+<li>Γείωση και αντικεραυνική προστασία</li>
+<li>Μονογραμμικά σχέδια πινάκων</li>
+</ul></div>
+<div><h3>Έγγραφα</h3><ul>
+<li>Εκτίμηση ηλεκτρικού φορτίου</li>
+<li>Τεχνικές προδιαγραφές</li>
+<li>Έντυπα για την άδεια οικοδομής</li>
+<li>Έντυπο προσφοράς για τους εργολάβους</li>
+<li>Μελέτη ενεργειακής απόδοσης, όπου χρειάζεται</li>
+</ul></div>
+</div>
+</section>
+<section class="w two" id="diadikasia">
+<h2>Πώς δουλεύουμε</h2>
+<ol class="how">
+<li><h3>Μας στέλνετε τα σχέδια</h3><p>Βλέπουμε τα αρχιτεκτονικά, συζητάμε τι χρειάζεστε και σας δίνουμε προσφορά.</p></li>
+<li><h3>Ετοιμάζουμε προσχέδια</h3><p>Τα βλέπετε εσείς και ο αρχιτέκτονας και κάνουμε τις αλλαγές πριν προχωρήσουμε.</p></li>
+<li><h3>Συντονισμός με τους μελετητές</h3><p>Ελέγχουμε τα σχέδια μαζί με τα στατικά και τα μηχανολογικά.</p></li>
+<li><h3>Παράδοση της μελέτης</h3><p>Παίρνετε τα τελικά σχέδια και τα έντυπα για την άδεια οικοδομής.</p></li>
+<li><h3>Επίβλεψη στο εργοτάξιο</h3><p>Ελέγχουμε ότι η εγκατάσταση γίνεται όπως μελετήθηκε.</p></li>
+</ol>
+</section>
+
+<style>
+.cont{padding-block:0 clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 56px;align-items:center}
 .cont p{margin:14px 0 28px;max-width:48ch}
 .cont dl{margin:0;border-top:1px solid var(--line)}
 .cont dl div{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
