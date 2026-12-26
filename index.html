@@ -259,14 +259,21 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);fon
 </section>
 </main>
 <footer><div class="w">© 2026 Yiannis Andreou, σύμβουλος ηλεκτρολόγος μηχανικός, ΕΤΕΚ A221828
-<p id="visits" data-url="https://emeleti-visits.autumn-queen-1865.workers.dev" style="margin:8px 0 0;max-width:80ch" hidden>Σε κάθε επίσκεψη καταγράφουμε την IP, την ώρα, την περιοχή κατά προσέγγιση, τη συσκευή, τη γλώσσα και από ποια σελίδα ήρθατε, για να ξέρουμε πόσοι μας επισκέπτονται και από πού. Τα στοιχεία φυλάγονται στο Cloudflare και σβήνονται μετά από 30 μέρες. Δεν χρησιμοποιούμε cookies. Για ερωτήσεις ή διαγραφή: <a href="mailto:info@emeleti.com">info@emeleti.com</a>.</p></div></footer>
+<p id="visits" data-url="https://emeleti-visits.autumn-queen-1865.workers.dev" style="margin:8px 0 0;max-width:80ch" hidden>Σε κάθε επίσκεψη καταγράφουμε την IP, την ώρα, την περιοχή κατά προσέγγιση, τη συσκευή και το μοντέλο της, τη γλώσσα και από ποια σελίδα ήρθατε, για να ξέρουμε πόσοι μας επισκέπτονται και από πού. Τα στοιχεία φυλάγονται στο Cloudflare και σβήνονται μετά από 30 μέρες. Δεν χρησιμοποιούμε cookies. Για ερωτήσεις ή διαγραφή: <a href="mailto:info@emeleti.com">info@emeleti.com</a>.</p></div></footer>
 <script>
 {
 // data-url: η διεύθυνση του προγράμματος καταγραφής στο Cloudflare. Όσο είναι κενή, δεν καταγράφεται τίποτα.
 const n=document.getElementById('visits'),u=n.dataset.url;
 if(u){
   n.hidden=false;
-  if(/(^|\.)emeleti\.com$/.test(location.hostname))fetch(u+'/hit',{method:'POST',mode:'no-cors',credentials:'omit',keepalive:true,body:JSON.stringify({page:location.pathname,ref:document.referrer,lang:navigator.language})}).catch(()=>{});
+  // άνοιγμα με #xoris-katagrafi: αυτό το πρόγραμμα περιήγησης δεν καταγράφεται πια, #me-katagrafi: καταγράφεται ξανά
+  const K='xoris-katagrafi',h=location.hash;let off=false;
+  try{if(h==='#'+K)localStorage.setItem(K,'1');if(h==='#me-katagrafi')localStorage.removeItem(K);off=localStorage.getItem(K)==='1'}catch{}
+  if(off){const s=document.createElement('strong');s.textContent=' Οι επισκέψεις από αυτό το πρόγραμμα περιήγησης δεν καταγράφονται.';n.append(s);if(h==='#'+K)addEventListener('load',()=>n.scrollIntoView({behavior:'instant'}))}
+  else if(/(^|\.)emeleti\.com$/.test(location.hostname)){
+    const send=model=>fetch(u+'/hit',{method:'POST',mode:'no-cors',credentials:'omit',keepalive:true,body:JSON.stringify({page:location.pathname,ref:document.referrer,lang:navigator.language,model})}).catch(()=>{}),d=navigator.userAgentData;
+    if(d&&d.getHighEntropyValues)d.getHighEntropyValues(['model']).then(v=>send(v.model||''),()=>send(''));else send('');
+  }
 }
 }
 </script>
