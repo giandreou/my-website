@@ -9,6 +9,8 @@
 <meta property="og:title" content="Yiannis Andreou, σύμβουλος ηλεκτρολόγος μηχανικός">
 <meta property="og:description" content="Ηλεκτρολογικές μελέτες για κατοικίες και κτίρια.">
 <meta property="og:image" content="https://www.emeleti.com/img/katoikia-nyxta.jpg">
+<link rel="alternate" hreflang="el" href="https://www.emeleti.com/">
+<link rel="alternate" hreflang="en" href="https://www.emeleti.com/en/">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Montserrat:wght@600&display=swap">
 <style>
@@ -34,13 +36,16 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:16px
 .brand img{width:66px;height:auto}
 nav{display:flex;gap:4px}
 nav a{padding:11px 12px;text-decoration:none;font-weight:500}
+nav .lang{border-left:1px solid var(--line);padding-left:16px;margin-left:4px}
+@media(max-width:560px){nav .lang{border:0;padding-left:0;margin-left:0}}
+@media(max-width:400px){nav a{font-size:14px!important}}
 nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
 @media(max-width:860px){.brand span{display:none}}
 @media(max-width:560px){header .w{flex-wrap:wrap;gap:0 16px;padding-top:8px}.brand img{width:54px}nav{width:100%;justify-content:space-between}nav a{padding:12px 0;font-size:15px}html{scroll-padding-top:120px}}
 </style>
 <header><div class="w">
 <a class="brand" href="#top" aria-label="Yiannis Andreou, αρχή σελίδας"><img src="img/ya.png" alt="" width="360" height="228"><span>YIANNIS ANDREOU<small>Σύμβουλος ηλεκτρολόγος μηχανικός</small></span></a>
-<nav aria-label="Κύριο μενού"><a href="#emeis">Ποιοι είμαστε</a><a href="#erga">Έργα</a><a href="#ypiresies">Υπηρεσίες</a><a href="#epikoinonia">Επικοινωνία</a></nav>
+<nav aria-label="Κύριο μενού"><a href="#emeis">Ποιοι είμαστε</a><a href="#erga">Έργα</a><a href="#ypiresies">Υπηρεσίες</a><a href="#epikoinonia">Επικοινωνία</a><a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a></nav>
 </div></header>
 
 <main id="top">
@@ -78,7 +83,7 @@ h1{font-size:clamp(36px,5.2vw,64px)}
 <section class="w about" id="emeis">
 <h2>Ποιοι είμαστε</h2>
 <div>
-<p>Είμαστε σύμβουλοι ηλεκτρολόγοι μηχανικοί με έδρα τη Λεμεσό. Υπεύθυνος του γραφείου είναι ο Γιάννης Ανδρέου, σύμβουλος ηλεκτρολόγος μηχανικός και ειδικευμένος εμπειρογνώμονας, απόφοιτος της Πολυτεχνικής Σχολής του Αριστοτελείου Πανεπιστημίου Θεσσαλονίκης.</p>
+<p>Είμαστε σύμβουλοι ηλεκτρολόγοι μηχανικοί με έδρα τη Λεμεσό. Υπεύθυνος του γραφείου είναι ο Γιάννης Ανδρέου, σύμβουλος ηλεκτρολόγος μηχανικός και ειδικευμένος εμπειρογνώμονας, απόφοιτος της Πολυτεχνικής Σχολής του Αριστοτελείου Πανεπιστημίου Θεσσαλονίκης. Είναι εγγεγραμμένος στο ΕΤΕΚ με αριθμό A221828.</p>
 <p>Από το 2023 μελετάμε κατοικίες, πολυκατοικίες και επαγγελματικούς χώρους. Συνεργαζόμαστε με τον αρχιτέκτονα και τους υπόλοιπους μελετητές, ετοιμάζουμε τα σχέδια για την άδεια οικοδομής και τα έντυπα προσφορών, και παρακολουθούμε το έργο στο εργοτάξιο.</p>
 </div>
 </section>
@@ -96,6 +101,7 @@ h1{font-size:clamp(36px,5.2vw,64px)}
 .card span{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px;padding-top:12px;font-size:19px}
 .card b{font-weight:600}.card i{font-style:normal;font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold);text-decoration-thickness:2px}
 .card small{display:block;font-size:16px;color:var(--soft)}
+.card .srv{color:var(--ink)}
 .card:hover b{text-decoration:underline;text-underline-offset:4px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:700px){.card{grid-column:1/-1}.grid{gap:32px}}
@@ -104,6 +110,7 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 .bar h3{margin:0;font-size:clamp(18px,2.4vw,24px);font-weight:600;line-height:1.25}
 .bar button{flex:none;min-height:46px;padding:0 18px;border:0;background:var(--ink);color:#fff;font:600 16px/1 Commissioner,sans-serif;cursor:pointer}
 .pics{display:grid;gap:clamp(12px,2vw,24px);max-width:1180px;margin:0 auto;padding:clamp(16px,3vw,32px) max(5vw,16px) 64px}
+.pics p{margin:0;font-size:19px}
 .pics img{display:block;width:100%;height:auto;max-height:92vh;object-fit:contain}
 </style>
 <section class="w erga" id="erga">
@@ -112,22 +119,22 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 <p class="jump"><a href="#epaggelmatika">Επαγγελματικοί χώροι</a><a href="#polykatoikies">Πολυκατοικίες</a><a href="#katoikies">Κατοικίες</a></p>
 <h3 id="epaggelmatika">Επαγγελματικοί χώροι</h3>
 <div class="grid">
-<a class="card" href="#ergo-iatriko"><img loading="lazy" src="img/iatriko/1.jpg" alt="Εξωτερική όψη ιατρικού κέντρου με φωτισμένο πλαίσιο στην πρόσοψη"><span><b>Ιατρικό κέντρο</b><i>7 εικόνες</i></span><small>2025</small></a>
-<a class="card" href="#ergo-grafeia"><img loading="lazy" src="img/grafeia/1.jpg" alt="Πρόσοψη κτιρίου γραφείων με μεγάλη γυάλινη επιφάνεια"><span><b>Κτίριο γραφείων</b><i>2 εικόνες</i></span><small>Λεμεσός, 2023</small></a>
+<a class="card" href="#ergo-iatriko"><img loading="lazy" src="img/iatriko/1.jpg" alt="Εξωτερική όψη ιατρικού κέντρου με φωτισμένο πλαίσιο στην πρόσοψη"><span><b>Ιατρικό κέντρο</b><i>7 εικόνες</i></span><small>2025</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
+<a class="card" href="#ergo-grafeia"><img loading="lazy" src="img/grafeia/1.jpg" alt="Πρόσοψη κτιρίου γραφείων με μεγάλη γυάλινη επιφάνεια"><span><b>Κτίριο γραφείων</b><i>2 εικόνες</i></span><small>Λεμεσός, 2023</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
 </div>
 <h3 id="polykatoikies">Πολυκατοικίες</h3>
 <div class="grid">
-<a class="card" href="#ergo-polemidia"><img loading="lazy" src="img/polemidia/1.jpg" alt="Πολυκατοικία με γραμμικό φωτισμό στις βεράντες"><span><b>Πολυκατοικία</b><i>3 εικόνες</i></span><small>Κάτω Πολεμίδια, 2026</small></a>
-<a class="card" href="#ergo-athanasios"><img loading="lazy" src="img/athanasios/1.jpg" alt="Είσοδος πολυκατοικίας με μάρμαρο, ξύλινες περσίδες και φωτισμό"><span><b>Πολυκατοικία</b><i>3 εικόνες</i></span><small>Άγιος Αθανάσιος, 2024</small></a>
-<a class="card" href="#ergo-germasogeia"><img loading="lazy" src="img/germasogeia/1.jpg" alt="Πολυκατοικία με καμπύλες βεράντες και επιτοίχια φωτιστικά"><span><b>Πολυκατοικία</b><i>4 εικόνες</i></span><small>Γερμασόγεια, 2023</small></a>
-<a class="card" href="#ergo-lemesos"><img loading="lazy" src="img/lemesos/1.jpg" alt="Λευκή πολυκατοικία πέντε επιπέδων με κλασικά στοιχεία"><span><b>Πολυκατοικία</b><i>3 εικόνες</i></span><small>Λεμεσός, 2024</small></a>
+<a class="card" href="#ergo-polemidia"><img loading="lazy" src="img/polemidia/1.jpg" alt="Πολυκατοικία με γραμμικό φωτισμό στις βεράντες"><span><b>Πολυκατοικία</b><i>3 εικόνες</i></span><small>Κάτω Πολεμίδια, 2026</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
+<a class="card" href="#ergo-athanasios"><img loading="lazy" src="img/athanasios/1.jpg" alt="Είσοδος πολυκατοικίας με μάρμαρο, ξύλινες περσίδες και φωτισμό"><span><b>Πολυκατοικία</b><i>3 εικόνες</i></span><small>Άγιος Αθανάσιος, 2024</small><small class="srv">Ηλεκτρολογική μελέτη και μελέτη ενεργειακής απόδοσης</small></a>
+<a class="card" href="#ergo-germasogeia"><img loading="lazy" src="img/germasogeia/1.jpg" alt="Πολυκατοικία με καμπύλες βεράντες και επιτοίχια φωτιστικά"><span><b>Πολυκατοικία</b><i>4 εικόνες</i></span><small>Γερμασόγεια, 2023</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
+<a class="card" href="#ergo-lemesos"><img loading="lazy" src="img/lemesos/1.jpg" alt="Λευκή πολυκατοικία πέντε επιπέδων με κλασικά στοιχεία"><span><b>Πολυκατοικία</b><i>3 εικόνες</i></span><small>Λεμεσός, 2024</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
 </div>
 <h3 id="katoikies">Κατοικίες</h3>
 <div class="grid">
-<a class="card" href="#ergo-ypsonas"><img loading="lazy" src="img/ypsonas/1.jpg" alt="Συγκρότημα λευκών διώροφων κατοικιών με πράσινες περσίδες"><span><b>Επτά κατοικίες</b><i>5 εικόνες</i></span><small>Ύψωνας, 2026</small></a>
-<a class="card" href="#ergo-pisina"><img loading="lazy" src="img/pisina/1.jpg" alt="Κατοικία με πισίνα, κήπο και υπαίθριο μπαρ"><span><b>Κατοικία με πισίνα</b><i>4 εικόνες</i></span><small>2024</small></a>
-<a class="card" href="#ergo-petra"><img loading="lazy" src="img/petra/1.jpg" alt="Διώροφη κατοικία με πέτρα και κρυφό φωτισμό στην πρόσοψη"><span><b>Κατοικία με πέτρα</b><i>3 εικόνες</i></span><small>2025</small></a>
-<a class="card" href="#ergo-veranta"><img loading="lazy" src="img/veranta/1.jpg" alt="Κατοικία με μεγάλες βεράντες, κήπο και χώρο ψησταριάς"><span><b>Κατοικία με βεράντες</b><i>5 εικόνες</i></span><small>2024</small></a>
+<a class="card" href="#ergo-ypsonas"><img loading="lazy" src="img/ypsonas/1.jpg" alt="Συγκρότημα λευκών διώροφων κατοικιών με πράσινες περσίδες"><span><b>Επτά κατοικίες</b><i>5 εικόνες</i></span><small>Ύψωνας, 2026</small><small class="srv">Ηλεκτρολογική μελέτη και μελέτη ενεργειακής απόδοσης</small></a>
+<a class="card" href="#ergo-pisina"><img loading="lazy" src="img/pisina/1.jpg" alt="Κατοικία με πισίνα, κήπο και υπαίθριο μπαρ"><span><b>Κατοικία με πισίνα</b><i>4 εικόνες</i></span><small>2024</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
+<a class="card" href="#ergo-petra"><img loading="lazy" src="img/petra/1.jpg" alt="Διώροφη κατοικία με πέτρα και κρυφό φωτισμό στην πρόσοψη"><span><b>Κατοικία με πέτρα</b><i>3 εικόνες</i></span><small>2025</small><small class="srv">Ηλεκτρολογική μελέτη και μελέτη ενεργειακής απόδοσης</small></a>
+<a class="card" href="#ergo-veranta"><img loading="lazy" src="img/veranta/1.jpg" alt="Κατοικία με μεγάλες βεράντες, κήπο και χώρο ψησταριάς"><span><b>Κατοικία με βεράντες</b><i>5 εικόνες</i></span><small>2024</small><small class="srv">Ηλεκτρολογική μελέτη</small></a>
 </div>
 </section>
 <dialog id="ergo" aria-labelledby="ergo-t"><div class="bar"><h3 id="ergo-t"></h3><button type="button" id="ergo-x">Κλείσιμο</button></div><div class="pics" id="ergo-p"></div></dialog>
@@ -221,7 +228,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);fon
 <img src="img/logo.png" width="900" height="900" loading="lazy" alt="Λογότυπο Yiannis Andreou, Energy Electrical Consultants Engineers">
 </section>
 </main>
-<footer><div class="w">© 2026 Yiannis Andreou, σύμβουλος ηλεκτρολόγος μηχανικός</div></footer>
+<footer><div class="w">© 2026 Yiannis Andreou, σύμβουλος ηλεκτρολόγος μηχανικός, ΕΤΕΚ A221828</div></footer>
 
 <script>
 {
@@ -233,12 +240,12 @@ b.addEventListener('click',()=>{
 });
 }
 {
-const E={"iatriko": ["Ιατρικό κέντρο, 2025", 7], "grafeia": ["Κτίριο γραφείων, Λεμεσός, 2023", 2], "polemidia": ["Πολυκατοικία, Κάτω Πολεμίδια, 2026", 3], "athanasios": ["Πολυκατοικία, Άγιος Αθανάσιος, 2024", 3], "germasogeia": ["Πολυκατοικία, Γερμασόγεια, 2023", 4], "lemesos": ["Πολυκατοικία, Λεμεσός, 2024", 3], "ypsonas": ["Επτά κατοικίες, Ύψωνας, 2026", 5], "pisina": ["Κατοικία με πισίνα, 2024", 4], "petra": ["Κατοικία με πέτρα, 2025", 3], "veranta": ["Κατοικία με βεράντες, 2024", 5]},d=document.getElementById('ergo'),t=document.getElementById('ergo-t'),p=document.getElementById('ergo-p');
+const E={"iatriko": ["Ιατρικό κέντρο, 2025", 7, "Ηλεκτρολογική μελέτη"], "grafeia": ["Κτίριο γραφείων, Λεμεσός, 2023", 2, "Ηλεκτρολογική μελέτη"], "polemidia": ["Πολυκατοικία, Κάτω Πολεμίδια, 2026", 3, "Ηλεκτρολογική μελέτη"], "athanasios": ["Πολυκατοικία, Άγιος Αθανάσιος, 2024", 3, "Ηλεκτρολογική μελέτη και μελέτη ενεργειακής απόδοσης"], "germasogeia": ["Πολυκατοικία, Γερμασόγεια, 2023", 4, "Ηλεκτρολογική μελέτη"], "lemesos": ["Πολυκατοικία, Λεμεσός, 2024", 3, "Ηλεκτρολογική μελέτη"], "ypsonas": ["Επτά κατοικίες, Ύψωνας, 2026", 5, "Ηλεκτρολογική μελέτη και μελέτη ενεργειακής απόδοσης"], "pisina": ["Κατοικία με πισίνα, 2024", 4, "Ηλεκτρολογική μελέτη"], "petra": ["Κατοικία με πέτρα, 2025", 3, "Ηλεκτρολογική μελέτη και μελέτη ενεργειακής απόδοσης"], "veranta": ["Κατοικία με βεράντες, 2024", 5, "Ηλεκτρολογική μελέτη"]},d=document.getElementById('ergo'),t=document.getElementById('ergo-t'),p=document.getElementById('ergo-p');
 let mine=false,y=0;
 const show=()=>{
   const k=location.hash.replace('#ergo-',''),e=location.hash.startsWith('#ergo-')&&E[k];
   if(!e){if(d.open)d.close();return}
-  t.textContent=e[0];p.replaceChildren();
+  t.textContent=e[0];p.replaceChildren();const q=document.createElement('p');q.textContent=e[2];p.append(q);
   for(let i=1;i<=e[1];i++){const m=new Image();m.alt=e[0]+', όψη '+i+' από '+e[1];if(i>2)m.loading='lazy';m.src='img/'+k+'/'+i+'.jpg';p.append(m)}
   if(!d.open)d.showModal();d.scrollTop=0;document.documentElement.style.overflow='hidden';
 };
