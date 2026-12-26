@@ -258,7 +258,18 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);fon
 <img src="../img/logo.png" width="900" height="900" loading="lazy" alt="Logo of Yiannis Andreou, Energy Electrical Consultants Engineers">
 </section>
 </main>
-<footer><div class="w">© 2026 Yiannis Andreou, electrical consulting engineer, ETEK A221828</div></footer>
+<footer><div class="w">© 2026 Yiannis Andreou, electrical consulting engineer, ETEK A221828
+<p id="visits" data-url="https://emeleti-visits.autumn-queen-1865.workers.dev" style="margin:8px 0 0;max-width:80ch" hidden>For each visit we record the IP address, time, approximate location, device, language and the page you came from, so that we know how many people visit us and from where. The records are kept on Cloudflare and deleted after 30 days. We do not use cookies. Questions or deletion requests: <a href="mailto:info@emeleti.com">info@emeleti.com</a>.</p></div></footer>
+<script>
+{
+// data-url: the address of the visit log on Cloudflare. While it is empty, nothing is recorded.
+const n=document.getElementById('visits'),u=n.dataset.url;
+if(u){
+  n.hidden=false;
+  if(/(^|\.)emeleti\.com$/.test(location.hostname))fetch(u+'/hit',{method:'POST',mode:'no-cors',credentials:'omit',keepalive:true,body:JSON.stringify({page:location.pathname,ref:document.referrer,lang:navigator.language})}).catch(()=>{});
+}
+}
+</script>
 
 <script>
 {
