@@ -1,102 +1,150 @@
 <!DOCTYPE html>
 <html lang="el">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ηλεκτρολόγος Μηχανικός | Coming Soon</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background: radial-gradient(circle, #101827 0%, #05070a 100%);
-            color: #ffffff;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            overflow: hidden;
-            text-align: center;
-        }
-
-        .container {
-            padding: 20px;
-            max-width: 600px;
-        }
-
-        /* Το όνομά σου */
-        .name {
-            font-size: 1.5rem;
-            color: #a0aec0;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            margin-bottom: 10px;
-        }
-
-        /* Ορθογραφημένος τίτλος */
-        h1 {
-            font-size: 3rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 40px;
-            color: #ffffff;
-            font-weight: 700;
-        }
-
-        /* Το Coming Soon που αναβοσβήνει */
-        .coming-soon {
-            font-size: 1.4rem;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 5px;
-            color: #00d4ff;
-            border: 2px solid #00d4ff;
-            padding: 15px 30px;
-            display: inline-block;
-            border-radius: 5px;
-            box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
-            /* Εδώ μπαίνει το animation για το αναβόσβημα */
-            animation: blinker 1.5s linear infinite;
-        }
-
-        .footer {
-            margin-top: 60px;
-            font-size: 0.9rem;
-            color: #4a5568;
-        }
-
-        /* Animation για το εφέ αναβοσβήματος (Blink) */
-        @keyframes blinker {
-            0% { opacity: 1.0; box-shadow: 0 0 15px rgba(0, 212, 255, 0.4); }
-            50% { opacity: 0.1; box-shadow: 0 0 0px rgba(0, 212, 255, 0); }
-            100% { opacity: 1.0; box-shadow: 0 0 15px rgba(0, 212, 255, 0.4); }
-        }
-
-        /* Responsive για κινητά */
-        @media (max-width: 480px) {
-            h1 { font-size: 2rem; }
-            .name { font-size: 1.1rem; }
-            .coming-soon { font-size: 1.1rem; padding: 10px 20px; }
-        }
-    </style>
+<meta charset="utf-8">
+<title>Yiannis Andreou, ηλεκτρολόγος μηχανικός</title>
+<meta name="claude:search" content="Ιστοσελίδα ηλεκτρολόγου μηχανικού και ειδικευμένου εμπειρογνώμονα στη Λεμεσό. Δείχνει έργα κατοικιών και πολυκατοικιών, υπηρεσίες μελέτης και στοιχεία επικοινωνίας. Λευκή σελίδα με μεγάλη νυχτερινή εικόνα και διακόπτη που ανάβει και σβήνει τα φώτα. Portfolio, electrical engineer website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ηλεκτρολογικές μελέτες, μελέτες ενεργειακής απόδοσης και επίβλεψη έργων στη Λεμεσό.">
+<meta property="og:title" content="Yiannis Andreou, ηλεκτρολόγος μηχανικός">
+<meta property="og:description" content="Ηλεκτρολογικές μελέτες για κατοικίες και κτίρια.">
+<meta property="og:image" content="https://www.emeleti.com/img/katoikia-nyxta.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Montserrat:wght@600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1a1c1e;--soft:#565b60;--line:#d9dbdd;--gold:#c98a1b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Commissioner,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2{font-weight:600;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
 
-    <div class="container">
-        <div class="name">ΓΙΑΝΝΗΣ ΑΝΔΡΕΟΥ</div>
-        
-        <h1>Ηλεκτρολόγος Μηχανικός</h1>
-        
-        <div class="coming-soon">Coming Soon</div>
-        
-        <div class="footer">
-            <p>&copy; 2026 Όλα τα δικαιώματα διατηρούνται.</p>
-        </div>
-    </div>
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;font:600 16px/1 Montserrat,sans-serif;letter-spacing:.14em}
+.brand img{width:66px;height:auto}
+nav{display:flex;gap:4px}
+nav a{padding:11px 12px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:7px}
+@media(max-width:760px){.brand span{display:none}nav a{padding:12px 8px;font-size:16px}}
+</style>
+<header><div class="w">
+<a class="brand" href="#top" aria-label="Yiannis Andreou, αρχή σελίδας"><img src="img/ya.png" alt="" width="360" height="228"><span>YIANNIS ANDREOU</span></a>
+<nav aria-label="Κύριο μενού"><a href="#erga">Έργα</a><a href="#ypiresies">Υπηρεσίες</a><a href="#epikoinonia">Επικοινωνία</a></nav>
+</div></header>
 
+<main id="top">
+<style>
+.hero{padding-block:clamp(32px,5vw,64px) clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 56px;align-items:end}
+h1{font-size:clamp(36px,5.2vw,64px)}
+.hero p{margin:0 0 20px;max-width:46ch;font-size:19px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.btn:hover{background:#000}
+.scene{position:relative;background:#04070d}
+.scene img{width:100%;height:clamp(300px,56vw,760px);object-fit:cover;object-position:50% 62%;transition:filter .5s}
+.scene.off img{filter:brightness(.2) saturate(.45)}
+.switch{position:absolute;right:max(5vw,16px);bottom:clamp(16px,3vw,40px);display:flex;align-items:center;gap:14px;min-height:56px;padding:8px 18px 8px 10px;background:#fff;color:var(--ink);border:0;font:600 17px/1.2 Commissioner,sans-serif;cursor:pointer}
+.switch i{position:relative;width:34px;height:42px;border:3px solid var(--ink);background:#fff}
+.switch i::after{content:"";position:absolute;left:50%;top:5px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--gold);transition:transform .2s}
+.scene.off .switch i::after{transform:translateY(14px);background:#8b8f93}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero p{font-size:18px}}
+</style>
+<section class="w hero">
+<h1>Ηλεκτρολογικές μελέτες για κατοικίες και κτίρια</h1>
+<div><p>Ηλεκτρολόγος μηχανικός και ειδικευμένος εμπειρογνώμονας στη Λεμεσό. Από το πρώτο σχέδιο μέχρι την επίβλεψη στο εργοτάξιο.</p><a class="btn" href="#epikoinonia">Μιλήστε μαζί μου</a></div>
+</section>
+<section class="scene" id="scene" aria-label="Κατοικία τη νύχτα">
+<img src="img/katoikia-nyxta.jpg" width="1920" height="1080" alt="Τρισδιάστατη απεικόνιση σύγχρονης διώροφης κατοικίας τη νύχτα, με φωτισμένα δωμάτια και πισίνα">
+<button class="switch" id="switch" type="button" aria-pressed="true"><i aria-hidden="true"></i><span>Σβήστε τα φώτα</span></button>
+</section>
+
+<style>
+.erga{padding-block:clamp(56px,8vw,112px)}
+.erga>p{max-width:60ch;margin:14px 0 36px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 24px}
+figure{margin:0;grid-column:span 5}
+figure:nth-child(4n+1),figure:nth-child(4n){grid-column:span 7}
+figure img{width:100%;height:clamp(240px,31vw,420px);object-fit:cover}
+figcaption{padding-top:12px;font-weight:500}
+@media(max-width:700px){figure,figure:nth-child(n){grid-column:1/-1}figure img{height:auto;aspect-ratio:3/2}.grid{gap:28px}}
+</style>
+<section class="w erga" id="erga">
+<h2>Έργα</h2>
+<p>Κατοικίες και πολυκατοικίες στις οποίες ανέλαβα τις ηλεκτρολογικές μελέτες. Οι εικόνες είναι τρισδιάστατες απεικονίσεις των έργων.</p>
+<div class="grid">
+<figure><img loading="lazy" src="img/katoikia-pisina.jpg" alt="Κατοικία με πισίνα, κήπο και υπαίθριο μπαρ"><figcaption>Κατοικία με πισίνα και υπαίθριο μπαρ</figcaption></figure>
+<figure><img loading="lazy" src="img/polykatoikia-led.jpg" alt="Πολυκατοικία τριών ορόφων με γραμμικό φωτισμό στις βεράντες"><figcaption>Πολυκατοικία με γραμμικό φωτισμό στις βεράντες</figcaption></figure>
+<figure><img loading="lazy" src="img/polykatoikia-kampyli.jpg" alt="Πολυκατοικία με καμπύλες βεράντες και επιτοίχια φωτιστικά"><figcaption>Πολυκατοικία με καμπύλη πρόσοψη</figcaption></figure>
+<figure><img loading="lazy" src="img/katoikia-petra.jpg" alt="Διώροφη κατοικία με πέτρα και κρυφό φωτισμό στην πρόσοψη"><figcaption>Κατοικία με πέτρα και κρυφό φωτισμό</figcaption></figure>
+<figure><img loading="lazy" src="img/sygkrotima.jpg" alt="Συγκρότημα διαμερισμάτων με ξύλινες επενδύσεις"><figcaption>Συγκρότημα διαμερισμάτων</figcaption></figure>
+<figure><img loading="lazy" src="img/polykatoikia-xylo.jpg" alt="Είσοδος πολυκατοικίας με μάρμαρο, ξύλινες περσίδες και φωτισμό"><figcaption>Πολυκατοικία με φωτισμένη είσοδο</figcaption></figure>
+<figure><img loading="lazy" src="img/polykatoikia-klasiki.jpg" alt="Λευκή πολυκατοικία πέντε επιπέδων με κλασικά στοιχεία"><figcaption>Πολυκατοικία με κλασικές γραμμές</figcaption></figure>
+<figure><img loading="lazy" src="img/katoikia-veranta.jpg" alt="Κατοικία με μεγάλες βεράντες, κήπο και χώρο ψησταριάς"><figcaption>Κατοικία με σκεπαστές βεράντες</figcaption></figure>
+</div>
+</section>
+
+<style>
+.serv{background:var(--ink);color:#fff;padding-block:clamp(56px,8vw,112px)}
+.serv .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px 56px}
+.bus{list-style:none;margin:0;padding:0;border-left:3px solid #fff}
+.bus li{position:relative;padding:0 0 38px 80px}
+.bus li:last-child{padding-bottom:0}
+.bus li::before{content:"";position:absolute;left:0;top:15px;width:34px;height:3px;background:#fff}
+.bus li::after{content:"";position:absolute;left:30px;top:4px;width:25px;height:25px;border-radius:50%;border:3px solid #fff;background:radial-gradient(circle,#fff3d6 0 2px,#e3a02c 5px 100%);background-clip:content-box;padding:3px}
+.bus h3{margin:0 0 4px;font-size:clamp(21px,2.2vw,26px);font-weight:600;line-height:1.3}
+.bus p{margin:0;max-width:58ch;color:#d3d6d9}
+@media(max-width:760px){.serv .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="serv" id="ypiresies"><div class="w">
+<h2>Υπηρεσίες</h2>
+<ul class="bus">
+<li><h3>Ηλεκτρολογικές μελέτες κτιρίων</h3><p>Σχέδια και υπολογισμοί για όλη την ηλεκτρική εγκατάσταση: πίνακες, κυκλώματα, πρίζες, γείωση, ασθενή ρεύματα και φωτισμός, μέσα και έξω.</p></li>
+<li><h3>Μελέτες ενεργειακής απόδοσης</h3><p>Ως ειδικευμένος εμπειρογνώμονας, αναλαμβάνω τη μελέτη ενεργειακής απόδοσης του κτιρίου σας.</p></li>
+<li><h3>Επίβλεψη έργων</h3><p>Έλεγχος στο εργοτάξιο, ώστε η εγκατάσταση να γίνει όπως μελετήθηκε.</p></li>
+</ul>
+</div></section>
+
+<style>
+.cont{padding-block:clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 56px;align-items:center}
+.cont p{margin:14px 0 28px;max-width:48ch}
+.cont dl{margin:0;border-top:1px solid var(--line)}
+.cont dl div{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}dd{margin:0;font-size:clamp(20px,2.6vw,30px);font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+dd a{text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:6px}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.cont{grid-template-columns:minmax(0,1fr)}.cont dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="w cont" id="epikoinonia">
+<div><h2>Έχετε έργο στα σχέδια;</h2>
+<p>Στείλτε μου τα αρχιτεκτονικά σχέδια και πείτε μου πού βρίσκεται το έργο.</p>
+<dl>
+<div><dt>Τηλέφωνο</dt><dd><a href="tel:+35799979151">+357 99 979151</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:info@emeleti.com">info@eMeleti.com</a></dd></div>
+<div><dt>Έδρα</dt><dd>Λεμεσός, Κύπρος</dd></div>
+</dl></div>
+<img src="img/logo.png" width="900" height="900" loading="lazy" alt="Λογότυπο Yiannis Andreou, Energy Electrical Consultants Engineers">
+</section>
+</main>
+<footer><div class="w">© 2026 Yiannis Andreou</div></footer>
+
+<script>
+{
+const scene=document.getElementById('scene'),b=document.getElementById('switch');
+b.addEventListener('click',()=>{
+  const off=scene.classList.toggle('off');
+  b.setAttribute('aria-pressed',String(!off));
+  b.lastElementChild.textContent=off?'Ανάψτε τα φώτα':'Σβήστε τα φώτα';
+});
+}
+</script>
 </body>
 </html>
