@@ -132,9 +132,9 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 <h3 id="katoikies">Houses</h3>
 <div class="grid">
 <a class="card" href="#ergo-ypsonas"><img loading="lazy" src="../img/ypsonas/1.jpg" alt="Development of white two-storey houses with green louvres"><span><b>Seven houses</b><i>5 images</i></span><small>Ypsonas, 2026</small><small class="srv">Electrical design and energy performance study</small></a>
-<a class="card" href="#ergo-pisina"><img loading="lazy" src="../img/pisina/1.jpg" alt="House with a pool, garden and outdoor bar"><span><b>House with pool</b><i>4 images</i></span><small>2024</small><small class="srv">Electrical design</small></a>
-<a class="card" href="#ergo-petra"><img loading="lazy" src="../img/petra/1.jpg" alt="Two-storey house with stone and concealed lighting on the facade"><span><b>Stone-clad house</b><i>3 images</i></span><small>2025</small><small class="srv">Electrical design and energy performance study</small></a>
-<a class="card" href="#ergo-veranta"><img loading="lazy" src="../img/veranta/1.jpg" alt="House with large verandas, a garden and a barbecue area"><span><b>House with verandas</b><i>5 images</i></span><small>2024</small><small class="srv">Electrical design</small></a>
+<a class="card" href="#ergo-pisina"><img loading="lazy" src="../img/pisina/1.jpg" alt="House with a pool, garden and outdoor bar"><span><b>House in Agios Theodoros</b><i>4 images</i></span><small>2024</small><small class="srv">Electrical design</small></a>
+<a class="card" href="#ergo-petra"><img loading="lazy" src="../img/petra/1.jpg" alt="Two-storey house with stone and concealed lighting on the facade"><span><b>House in Agios Ioannis Agrou</b><i>3 images</i></span><small>2025</small><small class="srv">Electrical design and energy performance study</small></a>
+<a class="card" href="#ergo-veranta"><img loading="lazy" src="../img/veranta/1.jpg" alt="House with large verandas, a garden and a barbecue area"><span><b>House in Ypsonas</b><i>5 images</i></span><small>2024</small><small class="srv">Electrical design</small></a>
 </div>
 </section>
 <dialog id="ergo" aria-labelledby="ergo-t"><div class="bar"><h3 id="ergo-t"></h3><button type="button" id="ergo-x">Close</button></div><div class="pics" id="ergo-p"></div></dialog>
@@ -231,6 +231,7 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 <div><dt>How long does a design take?</dt><dd>A design can take 1 to 2 months. It is best to send us the drawings early, before the permit application is submitted.</dd></div>
 <div><dt>How much does a design cost?</dt><dd>It depends on the size and use of the building and on what you need. Send us the architectural drawings and we will give you a quote.</dd></div>
 <div><dt>Can I make changes after I see the drawings?</dt><dd>Yes. We first show draft drawings to you and the architect, and we make the changes before preparing the final ones.</dd></div>
+<div><dt>Do you carry out the electrical installation?</dt><dd>No. We can suggest installers, though, and we supervise the work on your behalf.</dd></div>
 <div><dt>Do you also supervise the work on site?</dt><dd>Yes. We check that the installation is built as designed. We agree on this from the start, together with the quote.</dd></div>
 </dl>
 </section>
@@ -268,7 +269,7 @@ b.addEventListener('click',()=>{
 });
 }
 {
-const E={"iatriko": ["Medical centre, 2025", 7, "Electrical design"], "grafeia": ["Office building, Limassol, 2023", 2, "Electrical design"], "polemidia": ["Apartment building, Kato Polemidia, 2026", 3, "Electrical design"], "athanasios": ["Apartment building, Agios Athanasios, 2024", 3, "Electrical design and energy performance study"], "germasogeia": ["Apartment building, Germasogeia, 2023", 4, "Electrical design"], "lemesos": ["Apartment building, Limassol, 2024", 3, "Electrical design"], "ypsonas": ["Seven houses, Ypsonas, 2026", 5, "Electrical design and energy performance study"], "pisina": ["House with pool, 2024", 4, "Electrical design"], "petra": ["Stone-clad house, 2025", 3, "Electrical design and energy performance study"], "veranta": ["House with verandas, 2024", 5, "Electrical design"]},d=document.getElementById('ergo'),t=document.getElementById('ergo-t'),p=document.getElementById('ergo-p');
+const E={"iatriko": ["Medical centre, 2025", 7, "Electrical design"], "grafeia": ["Office building, Limassol, 2023", 2, "Electrical design"], "polemidia": ["Apartment building, Kato Polemidia, 2026", 3, "Electrical design"], "athanasios": ["Apartment building, Agios Athanasios, 2024", 3, "Electrical design and energy performance study"], "germasogeia": ["Apartment building, Germasogeia, 2023", 4, "Electrical design"], "lemesos": ["Apartment building, Limassol, 2024", 3, "Electrical design"], "ypsonas": ["Seven houses, Ypsonas, 2026", 5, "Electrical design and energy performance study"], "pisina": ["House in Agios Theodoros, 2024", 4, "Electrical design"], "petra": ["House in Agios Ioannis Agrou, 2025", 3, "Electrical design and energy performance study"], "veranta": ["House in Ypsonas, 2024", 5, "Electrical design"]},d=document.getElementById('ergo'),t=document.getElementById('ergo-t'),p=document.getElementById('ergo-p');
 let mine=false,y=0;
 const show=()=>{
   const k=location.hash.replace('#ergo-',''),e=location.hash.startsWith('#ergo-')&&E[k];
