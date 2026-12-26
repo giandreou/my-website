@@ -169,6 +169,13 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 .get h3{margin:0;padding-bottom:12px;border-bottom:2px solid var(--ink);font-size:clamp(21px,2.2vw,26px);font-weight:600;line-height:1.3}
 .get ul{list-style:none;margin:0;padding:0}
 .get li{padding:13px 0;border-bottom:1px solid var(--line)}
+.film{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 56px;align-items:center;margin:56px 0 0}
+.film video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#1f262d}
+.film h3{margin:0;font-size:clamp(23px,2.6vw,30px);font-weight:600;line-height:1.2}
+.film p{margin:12px 0 20px;max-width:42ch}
+.film button{min-height:46px;padding:0 18px;border:2px solid var(--ink);background:#fff;color:var(--ink);font:500 16px/1 Commissioner,sans-serif;cursor:pointer}
+.film button:hover{background:var(--ink);color:#fff}
+@media(max-width:760px){.film{grid-template-columns:minmax(0,1fr);margin-top:44px}}
 .how{list-style:none;counter-reset:n;margin:36px 0 0;padding:0}
 .how li{counter-increment:n;display:grid;grid-template-columns:56px minmax(0,4fr) minmax(0,7fr);gap:4px 24px;align-items:baseline;padding:20px 0;border-top:1px solid var(--line)}
 .how li:last-child{border-bottom:1px solid var(--line)}
@@ -195,6 +202,8 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;
 <li>Μελέτη ενεργειακής απόδοσης, όπου χρειάζεται</li>
 </ul></div>
 </div>
+<figure class="film"><video id="film" muted loop playsinline preload="none" width="1280" height="960" poster="video/sxedio-toixos.jpg" src="video/sxedio-toixos.mp4" aria-label="Κινούμενο σχέδιο: μια πρίζα τοποθετείται σε κάτοψη υπνοδωματίου, περνούν η σωλήνα και τα καλώδια στον τοίχο και μπαίνει η πρίζα πάνω από το κομοδίνο"></video>
+<figcaption><h3>Από το σχέδιο στον τοίχο</h3><p>Κάθε πρίζα έχει τη θέση της στο σχέδιο πριν αρχίσει η δουλειά στο εργοτάξιο.</p><button type="button" id="film-b">Αναπαραγωγή</button></figcaption></figure>
 </section>
 <section class="w two" id="diadikasia">
 <h2>Πώς δουλεύουμε</h2>
@@ -257,6 +266,14 @@ d.addEventListener('close',()=>{
   mine=false;scrollTo({top:y,behavior:'instant'});
 });
 addEventListener('hashchange',()=>{const was=d.open;show();if(was&&!d.open)scrollTo({top:y,behavior:'instant'})});show();
+}
+{
+const v=document.getElementById('film'),b=document.getElementById('film-b');v.muted=true;
+let stop=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lab=()=>{b.textContent=v.paused?'Αναπαραγωγή':'Παύση'};
+v.addEventListener('play',lab);v.addEventListener('pause',lab);
+b.addEventListener('click',()=>{if(v.paused){stop=false;v.play().catch(()=>{})}else{stop=true;v.pause()}});
+new IntersectionObserver(e=>{if(e[0].isIntersecting){if(!stop)v.play().catch(()=>{})}else v.pause()},{threshold:.35}).observe(v);
 }
 </script>
 </body>
